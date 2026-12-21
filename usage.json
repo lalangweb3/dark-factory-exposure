@@ -1,0 +1,8 @@
+{
+  "provider": "opencode",
+  "model": "opencode/big-pickle",
+  "cost_usd": 0,
+  "stage": "stage-1",
+  "sample_tests": "8 passed",
+  "smoke": "GET /health 200"
+}
